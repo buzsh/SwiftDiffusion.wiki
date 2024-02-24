@@ -1,6 +1,4 @@
-<sup>_Last Updated: Saturday, Feb 24, 2024_</sup>
-
-TODOs currently being worked on.
+List of TODOs currently being worked on and prioritized.
 
 ## Features
 
