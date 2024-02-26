@@ -7,6 +7,7 @@ List of TODOs currently being worked on and prioritized.
   - [ ] Additional configuration
 - [ ] Python
   - [x] Simple prompts foundation
+  - [x] VAEs
   - [x] LoRAs
   - [ ] ControlNet (IPAdaptor, ...)
   - [ ] Img2Img
