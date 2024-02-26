@@ -28,3 +28,4 @@ List of TODOs currently being worked on and prioritized.
   - [ ] Failed model load state handlers (present user with issue status)
 - [ ] Restart script environment
   - [ ] Reset app variables on new script load
+  - [ ] Refactor 'Disable VRAM optimizations' setting to reload instead of restart app
