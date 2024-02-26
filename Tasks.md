@@ -12,11 +12,16 @@ List of TODOs currently being worked on and prioritized.
   - [ ] ControlNet (IPAdaptor, ...)
   - [ ] Img2Img
   - [ ] Plugins (AnimateDiff, ...)
+- [ ] Prompt Generation Queue
+  - [ ] QueueView
+  - [ ] Add/remove PromptModel items from queue
+  - [ ] Async queue generation with completion handling
 
 ## Improvements
 
 - [ ] Rework PromptModel save states
-  - [ ] Save state triggers
+  - [ ] Save state triggers on sidebar item change
+  - [ ] Save state triggers on window/app close
 - [ ] Rework PromptModel onChange modifiers
 - [ ] Rework model checkpoint pre-loading to work with existing UI
   - [x] TypeError handlers (present user with issue status)
