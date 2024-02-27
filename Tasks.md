@@ -22,7 +22,10 @@ List of TODOs currently being worked on and prioritized.
 - [ ] Rework PromptModel save states
   - [ ] Save state triggers on sidebar item change
   - [ ] Save state triggers on window/app close
-- [ ] Rework PromptModel onChange modifiers
+- [x] Rework PromptModel onChange modifiers
+- [x] Stored image previews
+  - [x] Stored image compression
+  - [x] Stored image cache
 - [ ] Rework model checkpoint pre-loading to work with existing UI
   - [x] TypeError handlers (present user with issue status)
   - [ ] Failed model load state handlers (present user with issue status)
