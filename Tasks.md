@@ -42,3 +42,8 @@ List of TODOs currently being worked on and prioritized.
   - [ ] Reset app variables on new script load
   - [ ] Refactor 'Disable VRAM optimizations' setting to reload instead of restart app
 - [ ] Setup proper SwiftData model migration plans, schemas
+
+## Future
+
+- [ ] Dynamically create views, functionality based on user config via API
+- [ ] SwiftUI view builder for customizing dynamic views
