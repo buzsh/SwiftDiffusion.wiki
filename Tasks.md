@@ -1,7 +1,13 @@
 List of TODOs currently being worked on, prioritized.
 
 ## Core
+- [ ] Option to automatically setup A1111 from scratch
+  - [ ] Clone latest compatible release
+  - [ ] `venv`, install process
+  - [ ] Initial setup for JSON config files
+  - [ ] Have `SettingsView` automatically apply changes to JSON config
 - [ ] Transition to [**Observation framework**](https://developer.apple.com/documentation/Observation)
+  - [ ] Research foundational changes (ensure compatibility)
   - [x] Minimum deployment target `>= 14.0`
 - [ ] Merge `PromptModel`, `StoredPromptModel` into singular model entity
   - [ ] Repeat for child models where ideal
