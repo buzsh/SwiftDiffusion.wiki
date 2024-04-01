@@ -6,6 +6,9 @@ List of TODOs currently being worked on, prioritized.
   - [ ] `venv`, install process
   - [ ] Initial setup for JSON config files
   - [ ] Have `SettingsView` automatically apply changes to JSON config
+- [ ] Prepare for item generation queue
+  - [ ] Sidebar item progress should include percentage (loading indicator?)
+  - [ ] Refactor Txt2Img API interface with modular design
 - [ ] Transition to [**Observation framework**](https://developer.apple.com/documentation/Observation)
   - [ ] Research foundational changes (ensure compatibility)
   - [x] Minimum deployment target `>= 14.0`
